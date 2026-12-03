@@ -7,8 +7,8 @@ cask "noramtion" do
   desc "Native, lightweight Notion client"
   homepage "https://github.com/Erige005/noramtion"
 
-  depends_on macos: ">= :ventura"
   depends_on arch: :arm64
+  depends_on macos: :ventura
 
   app "NoRAMtion.app"
 
