@@ -1,4 +1,3 @@
-# Homebrew cask, for the erige005/homebrew-tap repository (Casks/noramtion.rb).
 cask "noramtion" do
   version "0.1.1"
   sha256 "a87db9d279a9a51aeeeb5bdc3751ceb3555943cbbede71e5d0426a754f8677d3"
