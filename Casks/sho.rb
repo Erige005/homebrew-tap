@@ -1,6 +1,6 @@
 cask "sho" do
-  version "1.0.0"
-  sha256 "4795cff00586665ccdd03bdd741f21ba8eaa6f6a94a3c0766e37e21884049a7c"
+  version "1.0.1"
+  sha256 "ba423ee380532c4e9d17fcc12c13bdfaa2ee8a4db271a9ca653a11a385d3a936"
 
   url "https://github.com/Erige005/sho/releases/download/v#{version}/Sho-mac-universal.dmg"
   name "Sho"
