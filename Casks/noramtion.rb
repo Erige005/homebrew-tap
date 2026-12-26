@@ -1,6 +1,6 @@
 cask "noramtion" do
-  version "0.1.1"
-  sha256 "a87db9d279a9a51aeeeb5bdc3751ceb3555943cbbede71e5d0426a754f8677d3"
+  version "0.2.0"
+  sha256 "f60371821c11dc3dee8e901d7f75ad31efeeb3ce0cbd1de22a1341a55c5302ee"
 
   url "https://github.com/Erige005/noramtion/releases/download/v#{version}/NoRAMtion-#{version}.zip"
   name "NoRAMtion"
